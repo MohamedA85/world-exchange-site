@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>World Exchange — Global Eco News</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="World Exchange — Global financial markets, forex, commodities, crypto prices and investment news." />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo-col">
+      <div class="site-title-vertical">Global<br/>Eco<br/>News</div>
+    </div>
+
+    <div class="top-right">
+      <div class="lang-icons" title="Languages (except Hebrew)">
+        <span>EN</span><span>FR</span><span>AR</span><span>ES</span><span>CN</span>
+      </div>
+
+      <div id="world-clock" class="world-clock"></div>
+
+      <div class="refresh-counter">
+        تحديث كل: <span id="refreshCounter">20</span>s
+      </div>
+    </div>
+  </header>
+
+  <nav class="main-nav">
+    <a href="index.html">Home</a>
+    <a href="news.html">Global Stock News</a>
+    <a href="trading.html">Trading</a>
+    <a href="forex.html">Exchange Rates</a>
+    <a href="commodities.html">Commodities</a>
+    <a href="crypto.html">Cryptocurrencies</a>
+    <a href="companies.html">Companies & Central Banks</a>
+    <a href="investors.html">Investments</a>
+    <a href="algeria.html">Algeria Investments</a>
+  </nav>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <h1>World Exchange</h1>
+        <p class="hero-sub">Realtime-ish markets — insights & global financial news. Prices refresh every 20 seconds where available.</p>
+      </div>
+      <div class="ticker" id="globalTicker"></div>
+    </section>
+
+    <section class="cards">
+      <div class="card">
+        <h3>Latest Stock Headlines</h3>
+        <div id="latestNews">Loading news…</div>
+        <a class="read-more" href="news.html">Read all news →</a>
+      </div>
+
+      <div class="card">
+        <h3>Top Forex Pairs</h3>
+        <div id="forexPreview">Loading forex…</div>
+        <a class="read-more" href="forex.html">View rates →</a>
+      </div>
+
+      <div class="card">
+        <h3>Top Commodities & Crypto</h3>
+        <div id="commoditiesPreview">Loading commodities…</div>
+        <div id="cryptoPreview"></div>
+        <a class="read-more" href="commodities.html">View commodities →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-left">
+      © <span id="year"></span> World Exchange — Global Eco News
+    </div>
+    <div class="footer-right signature">
+      <em>Mohamed Amine – DZ</em>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
